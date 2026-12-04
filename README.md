@@ -20,4 +20,6 @@
 <a href="https://www.instagram.com/iam_tatsuki05" target="_blank"><img align="center" src="https://raw.githubusercontent.com/iamtatsuki05/iamtatsuki05.github.io/main/public/images/links/instagram.webp" alt="Instagram" height="30" width="30" /></a>
 <a href="https://www.linkedin.com/in/iamtatsuki05" target="_blank"><img align="center" src="https://raw.githubusercontent.com/iamtatsuki05/iamtatsuki05.github.io/main/public/images/links/linkedin.ico" alt="LinkedIn" height="30" width="30" /></a>
 <a href="https://huggingface.co/iamtatsuki05" target="_blank"><img align="center" src="https://raw.githubusercontent.com/iamtatsuki05/iamtatsuki05.github.io/main/public/images/links/huggingface.svg" alt="Hugging Face" height="30" width="30" /></a>
+<a href="https://scholar.google.com/citations?user=mqf7zUIAAAAJ" target="_blank"><img align="center" src="https://raw.githubusercontent.com/iamtatsuki05/iamtatsuki05.github.io/main/public/images/links/google-scholar.ico" alt="Google Scholar" height="30" width="30" /></a>
+<a href="https://orcid.org/0009-0005-0916-2772" target="_blank"><img align="center" src="https://raw.githubusercontent.com/iamtatsuki05/iamtatsuki05.github.io/main/public/images/links/orcid.svg" alt="ORCID" height="30" width="30" /></a>
 </p>
